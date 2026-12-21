@@ -10,6 +10,9 @@
 *NyxTone is a music-making app (recording, instruments, effects, mixer, export). This repository contains
 builds only; the source code is closed. Downloads are under **Releases**.*
 
+Частина [Nyxilum](https://github.com/Faneraiy14/portfolio/blob/main/NYXILUM.uk.md) — мого особистого бренду програм.
+*Part of [Nyxilum](https://github.com/Faneraiy14/portfolio/blob/main/NYXILUM.md), my personal software brand.*
+
 ## Що завантажити / What to download
 
 | Файл | Що це |
